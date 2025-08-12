@@ -1,0 +1,44 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/home/hgf/VeriMake/bouffalo_sdk/drivers/lhal/include",
+                "/home/hgf/VeriMake/bouffalo_sdk/bsp/board/bl616dk",
+                "/home/hgf/VeriMake/bouffalo_sdk/components/utils/*/",
+                "/home/hgf/VeriMake/bouffalo_sdk/components/os/freertos/include",
+                "/home/hgf/VeriMake/bouffalo_sdk/components/net/lwip/lwip/src/include",
+                "/home/hgf/VeriMake/bouffalo_sdk/components/wireless/wifi6/inc",
+                "/home/hgf/VeriMake/bouffalo_sdk/drivers/soc/bl616/std/include",
+                "/home/hgf/VeriMake/bouffalo_sdk/drivers/rfparam/Inc",
+                "/home/hgf/VeriMake/bouffalo_sdk/components/shell",
+                "/home/hgf/VeriMake/bouffalo_sdk/bsp/common/lcd",
+                "/home/hgf/VeriMake/bouffalo_sdk/components/net/lwip/lwip/src/include/compat/posix",
+                "/home/hgf/VeriMake/bouffalo_sdk/components/crypto/mbedtls/mbedtls/include",
+                "/home/hgf/VeriMake/bouffalo_sdk/components/net/lwip/lwip/src/include/lwip",
+                "/home/hgf/VeriMake/bouffalo_sdk/components/graphics/lvgl",
+                "/home/hgf/VeriMake/bouffalo_sdk/components/fs_bak/fatfs/port/",
+                "/home/hgf/VeriMake/bouffalo_sdk/components/fs_bak/fatfs/",
+                "/home/hgf/VeriMake/bouffalo_sdk/examples/wifi/sta/full_project/wifi_manager/",
+                "/home/hgf/VeriMake/bouffalo_sdk/bsp/common/ES8388/",
+                "/home/hgf/VeriMake/bouffalo_sdk/drivers/lhal/include/",
+                "/home/hgf/VeriMake/bouffalo_sdk/components/graphics/lvgl/port/",
+                "/home/hgf/VeriMake/bouffalo_sdk/components/multimedia/xwebsocket/include/",
+                "/home/hgf/VeriMake/bouffalo_sdk/drivers/lhal/include/compiler/",
+                "/home/hgf/VeriMake/bouffalo_sdk/components/wireless/bluetooth/blestack/src/include/bluetooth"
+            ],
+            "defines": [],
+            "compilerPath": "/usr/bin/gcc",
+            "cStandard": "c17",
+            "cppStandard": "gnu++17",
+            "browse": {
+                "path":[
+                    "/home/hgf/VeriMake/bouffalo_sdk/**"
+                ]
+            },
+            "intelliSenseMode": "linux-gcc-x64"
+        }
+    ],
+    "version": 4
+}
